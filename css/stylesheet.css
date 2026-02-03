@@ -1,16 +1,78 @@
-*{
-    margin:0;
-    padding:0;
+
+* { /* generelt for alt */
+    margin:auto; /* space outside an element's border, auto=sentrert horisontalt*/
+    width:auto; /* bredde på blokk-level elementer, auto=like bred som parent container */
+    max-width: 1000px; /* max bredde på et element */
+    padding: 10px; /* space inside an element's border */
+    text-align:left;
+    font-family:monospace;
+}
+html {
+    background-color: olivedrab;
 }
 body {
-    background-color:yellowgreen;
+    background-color:blanchedalmond;
+    /*border: 1px solid yellowgreen;*/
 }
-h1 {
-    color: rgb(255, 99, 71);
-    width:fit-content;
-    margin: auto;
-    padding-top: 1rem;
+
+nav {
+    margin: 0;
+    padding: 0;
+}
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color: lightsteelblue;
+    display: flex;
+}
+nav ul li {
+    margin: 0;
+    padding: 0;
+}
+nav ul li a {
+    display: block;
+    color: darkslateblue;
+    padding: 14px;
+    text-decoration: none;
+}
+nav ul li a:hover {
+    background-color: steelblue;
+}
+
+h1 { /* hovedoverskrift */
+    color: maroon;
+    text-align: center;
+   /* border: 1px solid maroon;*/
+    
+}
+h2 {
+    color: darkslateblue;
+    /*border: 1px solid darkslateblue;*/
 }
 p {
-    color:blanchedalmond;
+    color:darkslateblue;
+    /*border: 1px solid darkslateblue;*/
+}
+
+.home {
+    color: darkslateblue;
+    text-align: center;
+    display:block;
+    max-width: 90%;
+    height: auto;
+    /*border: 1px solid green;*/
+}
+
+img.photo {
+    background-color: whitesmoke;
+    border: 1px solid darkkhaki;
+    border-radius: 4px;
+    padding: 5px;
+    margin: 0 auto 5px auto;
+}
+
+details { /* kun pilen for drop-down-menyen */
+    color: slateblue;
+    /*border: 1px solid orangered;*/
 }
