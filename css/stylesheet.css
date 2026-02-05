@@ -56,7 +56,6 @@ p {
 }
 
 .home {
-    color: darkslateblue;
     text-align: center;
     display:block;
     max-width: 90%;
@@ -72,7 +71,7 @@ img.photo {
     margin: 0 auto 5px auto;
 }
 
-details { /* kun pilen for drop-down-menyen */
+details { /* kun pilen og teksten for drop-down-menyen */
     color: slateblue;
     /*border: 1px solid orangered;*/
 }
