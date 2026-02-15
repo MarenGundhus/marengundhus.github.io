@@ -2,7 +2,7 @@
 * { /* generelt for alt */
     margin:auto; /* space outside an element's border, auto=sentrert horisontalt*/
     width:auto; /* bredde på blokk-level elementer, auto=like bred som parent container */
-    max-width: 1000px; /* max bredde på et element */
+    max-width: 1055px;
     padding: 10px; /* space inside an element's border */
     text-align:left;
     font-family:monospace;
@@ -11,7 +11,7 @@ html {
     background-color: olivedrab;
 }
 body {
-    background-color:blanchedalmond;
+    background-color:papayawhip;
     /*border: 1px solid yellowgreen;*/
 }
 
@@ -24,7 +24,7 @@ nav ul {
     margin: 0;
     padding: 0;
     background-color: lightsteelblue;
-    display: flex;
+    display:flex;
 }
 nav ul li {
     margin: 0;
@@ -63,7 +63,12 @@ p {
     /*border: 1px solid green;*/
 }
 
-img.photo {
+.homephotos {
+    display: flex;
+    justify-content: space-around;
+    overflow-x: scroll;
+}
+img.polaroid {
     background-color: whitesmoke;
     border: 1px solid darkkhaki;
     border-radius: 4px;
