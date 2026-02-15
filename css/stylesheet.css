@@ -1,5 +1,5 @@
 
-* { /* generelt for alt */
+* {
     margin:auto; /* space outside an element's border, auto=sentrert horisontalt*/
     width:auto; /* bredde på blokk-level elementer, auto=like bred som parent container */
     max-width: 1055px;
@@ -15,6 +15,7 @@ body {
     /*border: 1px solid yellowgreen;*/
 }
 
+/* --- nav-bar TODO: rydde opp litt her? --- */
 nav {
     margin: 0;
     padding: 0;
@@ -39,8 +40,9 @@ nav ul li a {
 nav ul li a:hover {
     background-color: steelblue;
 }
+/* ---------------------------------------- */
 
-h1 { /* hovedoverskrift */
+h1 {
     color: maroon;
     text-align: center;
    /* border: 1px solid maroon;*/
@@ -55,6 +57,7 @@ p {
     /*border: 1px solid darkslateblue;*/
 }
 
+/* ---------- index.html-innhold ------------ */
 .home {
     text-align: center;
     display:block;
@@ -75,6 +78,7 @@ img.polaroid {
     padding: 5px;
     margin: 0 auto 5px auto;
 }
+/* ---------------------------------------- */
 
 details { /* kun pilen og teksten for drop-down-menyen */
     color: slateblue;
