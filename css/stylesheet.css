@@ -16,6 +16,8 @@ html {
 }
 body {
     height: 100vh; /* 100% av viewport height */
+    display: flex;
+    flex-direction: column;
     background-color:lightgoldenrodyellow;
     background-image:url("rice-paper-2.png");
     /*border: 1px solid yellowgreen;*/
@@ -39,12 +41,21 @@ nav ul {
     list-style-type: none; 
     gap: 1em;
 }
+#note {
+    color:olive;
+    font-size: small;
+    background-color: khaki;
+    border-style:dashed;
+    margin-left: 5em;
+}
 nav ul li a {
     color: darkslateblue;
     text-decoration: none;
 }
 nav ul li a:hover {
     background-color: steelblue;
+    padding-top: 1em;
+    padding-bottom: 1em;
 }
 /* ---------------------------------------- */
 
@@ -91,7 +102,6 @@ nav ul li a:hover {
     border-color:darkkhaki;
     border-left-style: groove;
     border-bottom-style: groove;
-
 }
 #espen {
     grid-area: espen;
