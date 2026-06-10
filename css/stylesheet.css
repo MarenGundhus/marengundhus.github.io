@@ -17,6 +17,7 @@ html {
 body {
     background-color: lightgoldenrodyellow;
     background-image: url("rice-paper-2.png");
+    min-height: 100vh;
     /*border: 1px solid yellowgreen;*/
 }
 h1 {
@@ -26,8 +27,7 @@ h1 {
     padding: 1em;
 }
 
-
-/* --- nav-bar TODO: rydde opp litt her? --- */
+/* ---------- navigation bar ------------ */
 nav {
     background-color: lightsteelblue;
     padding: 1em;
@@ -50,73 +50,87 @@ nav ul li a:hover {
     border-style: dashed;
     margin-left: 1em;
 }
-/* ---------------------------------------- */
 
-/* ---------- index.html-innhold ------------ */
+/* ---------- index-innhold ------------ */
 .home-elements {
-    display: grid;
-    grid-template-areas: 
-        "songcontainer homephotos"
-        "quote quote"
-        "espen update";
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
 
     padding: 1em;
     gap: 1em;
-
+}
+.mediacontainer {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: space-between;
+    
+    gap: 3em;
 }
 #songcontainer {
-    grid-area: songcontainer;
-    padding: 1em;
+    margin-left: auto;
+    margin-right: auto;
 }
 .song {
     border: 0;
     width: 170px; 
     height: 170px;
 }
-#homephotos {
-    grid-area: homephotos;
+.photocontainer {
     display: flex;
-    justify-content: space-around;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+
+    padding: 1em;
+    gap: 1em;
+}
+#homephotos {
+    display: flex;
     overflow-x: scroll;
+    max-width: 500px;
 }
 #homephotos img {
-    width: 375px;
     padding-right: 1em;
 }
+#photoinfo {
+    background-color: darkkhaki;
+    border-radius: 5px;
+}
 #quote {
-    grid-area: quote;
-
-    padding: 5em;
-    margin: auto;
-
     font-size: x-large;
+
+    padding: 3em 2em 3em 2em;
+    margin: auto;
 
     background-color: khaki;
     border-color: darkkhaki;
     border-left-style: groove;
     border-bottom-style: groove;
-}
-#espen {
-    grid-area: espen;
-    padding: 3em;
-    color: maroon;
 
 }
-#espen a {
-    color: maroon;
-}
-#update {
-    grid-area: update;
+.infocontainer {
     display: flex;
-    justify-content: flex-end;
-    align-items: flex-end; 
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1em;
 }
-#update p {
+#friends {
+    color: maroon;
+    padding-right: 5em;
+}
+#friends ul {
+    list-style-type: none;
+}
+footer {
     font-size: small;
     color: gray;
 }
-/* ---------------------------------------- */
 
+/* ---------- about-innhold ------------ */
 .faq {
     display: flex;
     flex-direction: column;
