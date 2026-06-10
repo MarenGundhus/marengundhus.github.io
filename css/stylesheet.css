@@ -15,47 +15,40 @@ html {
     background-color: olivedrab;
 }
 body {
-    height: 100vh; /* 100% av viewport height */
-    display: flex;
-    flex-direction: column;
-    background-color:lightgoldenrodyellow;
-    background-image:url("rice-paper-2.png");
+    background-color: lightgoldenrodyellow;
+    background-image: url("rice-paper-2.png");
     /*border: 1px solid yellowgreen;*/
 }
 h1 {
     color: maroon;
     text-align: center;
-    font-size:xx-large;
-    padding:1em;
+    font-size: xx-large;
+    padding: 1em;
 }
 
 
 /* --- nav-bar TODO: rydde opp litt her? --- */
 nav {
-    display: flex;
     background-color: lightsteelblue;
-    padding:1em;
+    padding: 1em;
 }
 nav ul {
     display: flex; /* gjør at linkene legges ved siden av hverandre */
     list-style-type: none; 
-    gap: 1em;
-}
-#note {
-    color:olive;
-    font-size: small;
-    background-color: khaki;
-    border-style:dashed;
-    margin-left: 5em;
 }
 nav ul li a {
-    color: darkslateblue;
     text-decoration: none;
+    padding: 1em;
 }
 nav ul li a:hover {
     background-color: steelblue;
-    padding-top: 1em;
-    padding-bottom: 1em;
+}
+#note {
+    color: olive;
+    font-size: small;
+    background-color: khaki;
+    border-style: dashed;
+    margin-left: 1em;
 }
 /* ---------------------------------------- */
 
@@ -76,7 +69,7 @@ nav ul li a:hover {
     padding: 1em;
 }
 .song {
-    border:0;
+    border: 0;
     width: 170px; 
     height: 170px;
 }
@@ -99,13 +92,13 @@ nav ul li a:hover {
     font-size: x-large;
 
     background-color: khaki;
-    border-color:darkkhaki;
+    border-color: darkkhaki;
     border-left-style: groove;
     border-bottom-style: groove;
 }
 #espen {
     grid-area: espen;
-    padding:3em;
+    padding: 3em;
     color: maroon;
 
 }
