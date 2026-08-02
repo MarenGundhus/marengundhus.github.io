@@ -52,7 +52,7 @@ nav ul li a:hover {
 }
 
 /* ---------- index-innhold ------------ */
-.home-elements {
+#home-elements {
     display: flex;
     flex-direction: column;
     align-items: stretch;
@@ -60,7 +60,8 @@ nav ul li a:hover {
     padding: 1em;
     gap: 1em;
 }
-.mediacontainer {
+
+#firstrow {
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;
@@ -99,6 +100,10 @@ nav ul li a:hover {
     background-color: darkkhaki;
     border-radius: 5px;
 }
+
+#secondrow {
+    display: flex;
+}
 #quote {
     font-size: x-large;
 
@@ -111,7 +116,8 @@ nav ul li a:hover {
     border-bottom-style: groove;
 
 }
-.infocontainer {
+
+#thirdrow {
     display: flex;
     flex-wrap: wrap;
     align-items: flex-end;
@@ -143,7 +149,7 @@ footer {
 }
 
 /* ---------- songs-innhold ------------ */
-.songarchive {
+#songarchive {
     display: flex;
     flex-direction: column;
     align-items: center;
