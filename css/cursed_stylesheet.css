@@ -1,0 +1,180 @@
+* {
+    margin: 0; /* space outside an element's border, auto=sentrert horisontalt*/
+    padding: 0; /* space inside an element's border */
+    width: auto; /* bredde på blokk-level elementer, auto=like bred som parent container */
+    max-width: 100%; /* maks bredde på elementer, 100%=like bred som parent container */
+    height: auto; /* høyde på blokk-level elementer, auto=tilpasser seg innholdet */
+
+    text-align: left;
+    color: darkslateblue;
+    font-size: large;
+    font-family: monospace;
+
+    animation: spin 10s linear 0s infinite;
+}
+@keyframes spin {
+    0% {transform: rotate(0deg);}
+    100% {transform: rotate(360deg);}
+}
+html {
+    background-color: olivedrab;
+}
+body {
+    background-color: lightgoldenrodyellow;
+    background-image: url("rice-paper-2.png");
+    min-height: 100vh;
+    /*border: 1px solid yellowgreen;*/
+}
+h1 {
+    color: maroon;
+    text-align: center;
+    font-size: xx-large;
+    padding: 1em;
+}
+
+/* ---------- navigation bar ------------ */
+nav {
+    background-color: lightsteelblue;
+    padding: 1em;
+}
+nav ul {
+    display: flex; /* gjør at linkene legges ved siden av hverandre */
+    list-style-type: none; 
+}
+nav ul li a {
+    text-decoration: none;
+    padding: 1em;
+}
+nav ul li a:hover {
+    background-color: steelblue;
+}
+#note {
+    color: olive;
+    font-size: small;
+    background-color: khaki;
+    outline-style: dotted;
+    margin-left: 1em;
+    padding: 1px;
+}
+#note i {
+    color: olive;
+    font-size: small;
+}
+
+/* ---------- index-innhold ------------ */
+#home-elements {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+
+    padding: 1em;
+    gap: 1em;
+}
+
+#firstrow {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    justify-content: space-between;
+    
+    gap: 3em;
+}
+#songcontainer {
+    margin-left: auto;
+    margin-right: auto;
+}
+.song {
+    border: 0;
+    width: 250px; 
+    height: 250px;
+}
+.photocontainer {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+
+    padding: 1em;
+    gap: 1em;
+}
+#homephotos {
+    display: flex;
+    overflow-x: scroll;
+    max-width: 500px;
+}
+#homephotos img {
+    padding-right: 1em;
+}
+#photoinfo {
+    background-color: darkkhaki;
+    border-radius: 5px;
+}
+
+#secondrow {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: center;
+
+    max-width: fit-content;
+    
+    font-size: large;
+
+    margin: auto;
+    padding: 2em 1em 2em 1em;
+
+    background-color: khaki;
+    border-color: darkkhaki;
+    border-left-style: groove;
+    border-bottom-style: groove;
+}
+
+.transparent {
+    border: 0;
+    background: transparent;
+}
+
+#redbutton {
+    margin-top: 2em;
+}
+
+#redbutton:active {
+    animation: pop 3s;
+}
+
+#redbutton:focus {
+    animation:none;
+}
+
+@keyframes pop {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(0.7);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+#thirdrow {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1em;
+}
+#friends {
+    color: maroon;
+    padding-right: 5em;
+}
+#friends ul {
+    list-style-type: none;
+}
+footer {
+    font-size: small;
+    color: gray;
+}
+

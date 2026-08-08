@@ -47,8 +47,13 @@ nav ul li a:hover {
     color: olive;
     font-size: small;
     background-color: khaki;
-    border-style: dashed;
+    outline-style: dotted;
     margin-left: 1em;
+    padding: 1px;
+}
+#note i {
+    color: olive;
+    font-size: small;
 }
 
 /* ---------- index-innhold ------------ */
@@ -103,18 +108,50 @@ nav ul li a:hover {
 
 #secondrow {
     display: flex;
-}
-#quote {
-    font-size: x-large;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: center;
 
-    padding: 3em 2em 3em 2em;
+    max-width: fit-content;
+    
+    font-size: large;
+
     margin: auto;
+    padding: 2em 1em 2em 1em;
 
     background-color: khaki;
     border-color: darkkhaki;
     border-left-style: groove;
     border-bottom-style: groove;
+}
 
+.transparent {
+    border: 0;
+    background: transparent;
+}
+
+#redbutton {
+    margin-top: 2em;
+}
+
+#redbutton:active {
+    animation: pop 3s;
+}
+
+#redbutton:focus {
+    animation:none;
+}
+
+@keyframes pop {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(0.7);
+    }
+    100% {
+        transform: scale(1);
+    }
 }
 
 #thirdrow {
